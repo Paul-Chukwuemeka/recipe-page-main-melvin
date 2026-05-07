@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Outfit";
+    src: url(./assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: "Young serif";
+    src: url(./assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+
+
+.young-serif{
+    font-family: "Young Serif", serif;
+}
+
+body{
+    background-color: hsl(30, 54%, 90%);
+    font-family: "Outfit", sans-serif;
+
+}
+
+.container{
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 20px;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: white;
+    height: fit-content;
+}
+
+img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+h1{
+    margin: 20px 0 10px 0;
+    font-weight: 500;
+    font-size: 44px;
+    color:  hsl(24, 5%, 18%);
+}
+
+.description{
+    color:  hsl(30, 10%, 34%);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 25px;
+}
+
+
+.prep{
+    margin: 25px 0;
+    background-color: hsl(330, 100%, 98%);
+    padding: 25px;
+
+    li::marker{
+        color: hsl(332, 51%, 32%);
+    }
+}
+
+h3{
+    color: hsl(332, 51%, 32%);
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+
+ul{
+    font-size: 18px;
+    color:  hsl(30, 10%, 34%);
+    list-style-position: inside;
+}
+
+b{
+    font-weight: 600;
+}
+
+li{
+ line-height: 30px;    
+
+}
+
+
+h2{
+    font-size: 35px;
+    letter-spacing: 1px;
+    font-weight: 500;
+
+    color: hsl(14, 45%, 36%);
+}
+
+hr{
+    margin: 20px 0;
+    background-color: hsl(30, 18%, 87%);
+    border: none; 
+    height: 1px;
+}
+
+li::marker{
+    color: hsl(14, 45%, 36%);
+}
+
+ol{
+    color:  hsl(30, 10%, 34%);
+    li{
+        margin-left: 20px;
+        padding-left: 15px;
+    }
+}
+
+
+.table{
+    margin-top: 15px;
+    p{
+        width: 49%;
+        display: inline-block;
+        padding: 5px 0;
+        padding-left: 30px;
+        font-weight: 600;
+        color: hsl(30, 10%, 34%);
+    }
+    .values{
+        color: hsl(14, 45%, 36%);
+    }
+    hr{
+        margin: 5px 0;
+    }
+}
